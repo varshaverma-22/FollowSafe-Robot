@@ -30,7 +30,7 @@ flowchart LR
 
 ## Circuit diagram
 
-![Proteus circuit](results/circuit_diagram.webp)
+![Proteus circuit](results/circuit_diagram.png)
 
 ## Components and pin configuration
 
@@ -91,7 +91,7 @@ The emergency-stop buzzer was reported working in Proteus; sound is not captured
 
 | Left | Right |
 |---|---|
-| ![Left turn](results/turn_left.webp) | ![Right turn](results/turn_right.png) |
+| ![Left turn](results/turn_left.png) | ![Right turn](results/turn_right.png) |
 
 ### Stop modes
 
@@ -106,8 +106,8 @@ The emergency-stop buzzer was reported working in Proteus; sound is not captured
 ```text
 self_driving_bot/
 ├── firmware/
-│   └── Follow_me_robot/
-│       └── Follow_me_robot.ino
+│   └── follow_me_robot/
+│       └── follow_me_robot.ino
 ├── simulation/
 │   └── follow_me_robot.pdsprj
 ├── results/
