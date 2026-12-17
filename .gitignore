@@ -1,0 +1,11 @@
+*.workspace
+*.pdsprj.*
+*.bak
+build/
+*.elf
+*.eep
+*.map
+*.o
+*.d
+Thumbs.db
+.DS_Store
