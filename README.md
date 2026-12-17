@@ -1,4 +1,4 @@
-# Arduino-Based Follow-Me Robot with Collision Warning and PWM Motor Control
+# FollowSafe: Autonomous Follow-Me Robot with Collision Warning
 
 A sensor-based embedded control prototype implemented using Arduino Uno and simulated in Proteus. The robot uses an ultrasonic sensor for distance measurement and two IR sensors for direction selection. Two L293D motor drivers control four DC motors using PWM, while LEDs, a buzzer and UART diagnostics indicate the operating mode.
 
